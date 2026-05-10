@@ -1,10 +1,10 @@
-# 🚁 Détection de Collision — Essaim de Drones UAV
+#  Détection de Collision — Essaim de Drones UAV
  
 Un système de détection en temps réel de la paire de drones la plus proche dans un essaim de **10 000 drones autonomes**, écrit en C avec arithmétique pure des pointeurs.
  
 ---
  
-## 📌 Le problème
+##  Le problème
  
 Chaque milliseconde, les capteurs radar génèrent les coordonnées 3D (x, y, z) de 10 000 drones qui volent dans le même espace aérien. Le système doit identifier instantanément les deux drones les plus proches l'un de l'autre pour déclencher une manœuvre d'évitement avant qu'ils ne se percutent.
  
@@ -12,7 +12,7 @@ L'approche naïve (comparer chaque drone avec tous les autres) effectue **~50 mi
  
 ---
  
-## ⚙️ L'algorithme
+##  L'algorithme
  
 La solution combine deux étapes pour atteindre une complexité **O(n log n)** :
  
@@ -33,7 +33,7 @@ Car si l'écart sur X seul dépasse déjà la meilleure distance connue, la vrai
  
 ---
  
-## 📊 Comparaison des performances
+##  Comparaison des performances
  
 | Approche | Complexité | Opérations (N=10 000) | Résultat |
 |---|---|---|---|
